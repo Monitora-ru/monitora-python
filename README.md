@@ -2,6 +2,8 @@
 
 **[English version below](#english)**
 
+> **[Monitora](https://www.monitora.ru/)** — парсинг, мониторинг и аналитика объявлений Авито, с API и подключением к ChatGPT и Claude. Сбор выдачи и карточек в браузере, слежение за ценами по расписанию, анализ конкурентов и магазинов с отзывами, выгрузка в Excel и Google Таблицы.
+
 Клиент [Monitora API](https://www.monitora.ru/api/): объявления, цены, продавцы, спрос, продвижение и магазины конкурентов на Авито — с уже посчитанной аналитикой и слежением по расписанию.
 
 - без зависимостей, только стандартная библиотека, Python 3.10+;
@@ -98,6 +100,8 @@ Monitora не аффилирована с Авито. Лицензия SDK — M
 ---
 
 ## English
+
+> **[Monitora](https://www.monitora.ru/en/avito-mcp/)** — Avito scraping, monitoring and analytics, with an API and ChatGPT and Claude connectors.
 
 Python client for the [Monitora API](https://www.monitora.ru/en/avito-mcp/): listings, prices, sellers, demand, paid promotion and competitor shops on **Avito**, Russia's largest classifieds marketplace — with analytics already computed and scheduled snapshots.
 
