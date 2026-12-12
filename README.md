@@ -4,7 +4,7 @@
 
 Клиент [Monitora API](https://www.monitora.ru/api/): объявления, цены, продавцы, спрос, продвижение и магазины конкурентов на Авито — с уже посчитанной аналитикой и слежением по расписанию.
 
-- без зависимостей, только стандартная библиотека, Python 3.9+;
+- без зависимостей, только стандартная библиотека, Python 3.10+;
 - страницы списков листаются сами;
 - повторы при `429` и `503` по заголовку `Retry-After`;
 - запуск сбора с ключом идемпотентности: обрыв связи не запустит второй сбор;
@@ -101,7 +101,7 @@ Monitora не аффилирована с Авито. Лицензия SDK — M
 
 Python client for the [Monitora API](https://www.monitora.ru/en/avito-mcp/): listings, prices, sellers, demand, paid promotion and competitor shops on **Avito**, Russia's largest classifieds marketplace — with analytics already computed and scheduled snapshots.
 
-No dependencies (standard library only, Python 3.9+), automatic pagination, retries on `429`/`503` honoring `Retry-After`, idempotency keys when starting runs, `runs.wait()`, and webhook signature verification.
+No dependencies (standard library only, Python 3.10+), automatic pagination, retries on `429`/`503` honoring `Retry-After`, idempotency keys when starting runs, `runs.wait()`, and webhook signature verification.
 
 ```bash
 pip install git+https://github.com/Monitora-ru/monitora-python
